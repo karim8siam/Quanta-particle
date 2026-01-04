@@ -1,0 +1,4 @@
+python-telegram-bot==22.5
+python-dotenv==1.0.0
+# Use a SQLAlchemy build compatible with Python 3.13
+sqlalchemy==2.0.45
